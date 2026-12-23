@@ -1,6 +1,6 @@
 
 from typing import Annotated, Literal, TypedDict
-
+from dataclasses import dataclass
 from langchain_core.messages import (
     AnyMessage,
     AIMessage,
@@ -52,7 +52,7 @@ class InvoiceState(TypedDict):
     policy_context: str
     invoice_details: InvoiceExtraction | None
     
-
+@dataclass
 class InvoiceContext:  
     """Dependencies injected per run via the `context` argument."""
 
